@@ -9,6 +9,7 @@
     min-height: 100vh;
     background: linear-gradient(135deg, #153677, #4e085f);
     padding: 10px;
+    overflow: hidden;
 }
 .todo-app{
     width: 100%;
@@ -95,4 +96,5 @@ ul li span{
 }
 ul li span:hover{
 background: #edeef0;
+
 }
